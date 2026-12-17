@@ -12,12 +12,27 @@ const talks = [
     description: "Tackling the challenges of API docs, outdated SDKs, WAFs, and custom authentication logic when teams want to move fast.",
     url: "https://www.youtube.com/watch?v=mFtuTPgrFbA",
   },
+  {
+    title: "Open Standards for Agents",
+    videoId: "dchMd6hryj8",
+    description: "Why open standards like the Agent Client Protocol and Strands matter for AI agents, recorded at AWS Comsum in Manchester in 2026.",
+    url: "https://www.youtube.com/watch?v=dchMd6hryj8",
+  },
+];
+
+const podcasts = [
+  {
+    title: "AI SDLC after re:Invent 2026: 7 launches to try first",
+    show: "The AWS Developers Podcast",
+    date: "Dec 2026",
+    url: "https://developers.podcast.go-aws.com/web/episodes/234/index.html",
+  },
 ];
 ---
 
 <section id="talks">
   <div class="container">
-    <h2 class="section-heading">Talks & Presentations</h2>
+    <h2 class="section-heading">Talks & Media</h2>
     <p class="section-intro">I regularly speak at meetups, user groups, and conferences about serverless, event-driven architecture, and AWS.</p>
 
     <div class="talks-grid">
@@ -41,6 +56,31 @@ const talks = [
           </div>
         </a>
       ))}
+    </div>
+
+    <div class="podcast-section">
+      <h3 class="subsection-heading">Podcast Appearances</h3>
+      <div class="podcast-list">
+        {podcasts.map((podcast) => (
+          <a href={podcast.url} target="_blank" rel="noopener noreferrer" class="podcast-item">
+            <svg class="podcast-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"></path>
+              <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
+              <line x1="12" y1="19" x2="12" y2="23"></line>
+              <line x1="8" y1="23" x2="16" y2="23"></line>
+            </svg>
+            <div class="podcast-body">
+              <span class="podcast-title">{podcast.title}</span>
+              <span class="podcast-meta">{podcast.show} &middot; {podcast.date}</span>
+            </div>
+            <svg class="podcast-external" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+              <polyline points="15 3 21 3 21 9" />
+              <line x1="10" y1="14" x2="21" y2="3" />
+            </svg>
+          </a>
+        ))}
+      </div>
     </div>
 
     <div class="view-all">
@@ -143,6 +183,70 @@ const talks = [
     color: var(--color-text-muted);
     font-size: 0.9rem;
     line-height: 1.5;
+  }
+
+  .podcast-section {
+    margin-top: 3rem;
+  }
+
+  .subsection-heading {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--color-text);
+    margin-bottom: 1.25rem;
+  }
+
+  .podcast-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .podcast-item {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    background: var(--color-card-bg);
+    border: 1px solid var(--color-border);
+    border-radius: 12px;
+    padding: 1.25rem 1.5rem;
+    text-decoration: none;
+    color: inherit;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  .podcast-item:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  }
+
+  .podcast-icon {
+    color: var(--color-primary);
+    flex-shrink: 0;
+  }
+
+  .podcast-body {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    flex: 1;
+  }
+
+  .podcast-title {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--color-text);
+    line-height: 1.4;
+  }
+
+  .podcast-meta {
+    font-size: 0.85rem;
+    color: var(--color-text-muted);
+  }
+
+  .podcast-external {
+    color: var(--color-text-muted);
+    flex-shrink: 0;
   }
 
   .view-all {
