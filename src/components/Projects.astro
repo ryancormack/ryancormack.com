@@ -31,7 +31,7 @@ const projects = [
     name: "strands-acp",
     description: "ACP bridge for Strands agents - expose any Strands agent via the Agent Client Protocol",
     language: "TypeScript",
-    stars: 3,
+    stars: 5,
     archived: false,
     url: "https://github.com/ryancormack/strands-acp",
     npmUrl: "https://www.npmjs.com/package/@ryancormack/strands-acp",
@@ -64,7 +64,7 @@ const projects = [
     name: "aws-console-share-extension",
     description: "Browser extension for sharing AWS console sessions",
     language: "TypeScript",
-    stars: 2,
+    stars: 1,
     archived: false,
     url: "https://github.com/ryancormack/aws-console-share-extension",
   },
@@ -77,37 +77,44 @@ const projects = [
     url: "https://github.com/ryancormack/smithy-mcp",
   },
   {
-    name: "strands-ts",
-    description: "TypeScript implementation of Strands agents framework",
-    language: "TypeScript",
-    stars: 8,
-    archived: true,
-    url: "https://github.com/ryancormack/strands-ts",
-  },
-  {
-    name: "cdk-webapp",
-    description:
-      "Deploy static web apps and serverless backends to AWS with CDK",
-    language: "TypeScript",
-    stars: 7,
-    archived: true,
-    url: "https://github.com/ryancormack/cdk-webapp",
-  },
-  {
-    name: "parameter-store-extension",
-    description: "AWS Parameter Store Lambda Extension",
-    language: "TypeScript",
-    stars: 1,
+    name: "strands-decider-lambda",
+    description: "Strands Decider served from a scale-to-zero Lambda Function URL - CPU-only inference for pennies per request",
+    language: "Python",
+    stars: 0,
     archived: false,
-    url: "https://github.com/ryancormack/parameter-store-extension",
+    url: "https://github.com/ryancormack/strands-decider-lambda",
   },
   {
-    name: "q-view",
-    description: "Enhanced viewer for Amazon Q Developer",
-    language: "TypeScript",
-    stars: 1,
+    name: "snapstart-vs-provisioned-vs-regular",
+    description: "The same Lambda container deployed three ways - SnapStart, provisioned concurrency and regular - to compare cold starts and cost",
+    language: "HCL",
+    stars: 0,
     archived: false,
-    url: "https://github.com/ryancormack/q-view",
+    url: "https://github.com/ryancormack/snapstart-vs-provisioned-vs-regular",
+  },
+  {
+    name: "kiro-container",
+    description: "Run Kiro CLI in an isolated Linux container using Apple Containers and Amazon Linux 2023",
+    language: "Dockerfile",
+    stars: 2,
+    archived: false,
+    url: "https://github.com/ryancormack/kiro-container",
+  },
+  {
+    name: "car-track-builder",
+    description: "A browser-based 2.5D car track builder with Three.js - snap orange track together and send a car through loops and corkscrews",
+    language: "TypeScript",
+    stars: 0,
+    archived: false,
+    url: "https://github.com/ryancormack/car-track-builder",
+  },
+  {
+    name: "train-world",
+    description: "A pixel-art train sandbox built with Flutter and Flame - lay track, place stations, and watch trains trundle around",
+    language: "Dart",
+    stars: 0,
+    archived: false,
+    url: "https://github.com/ryancormack/train-world",
   },
 ];
 
@@ -121,6 +128,8 @@ const languageColors: Record<string, string> = {
   Rust: "#dea584",
   JavaScript: "#f1e05a",
   HTML: "#e34c26",
+  HCL: "#844FBA",
+  Dockerfile: "#384d54",
 };
 ---
 
@@ -221,7 +230,7 @@ const languageColors: Record<string, string> = {
 
     <div class="view-all">
       <a href="https://github.com/ryancormack?tab=repositories" target="_blank" rel="noopener noreferrer" class="view-all-link">
-        View all 60+ repositories on GitHub
+        View all repositories on GitHub
         <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
           <line x1="5" y1="12" x2="19" y2="12" />
           <polyline points="12 5 19 12 12 19" />
